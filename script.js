@@ -1,1 +1,1 @@
-console.log("hellow this is script"
+console.log("hellow this is script")
