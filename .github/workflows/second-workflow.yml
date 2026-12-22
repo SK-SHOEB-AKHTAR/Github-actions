@@ -9,7 +9,7 @@ jobs:
     my-secondjob:
         runs-on: ubuntu-letest
         steps:
-            - name: second job
+            - name: "second job"
               run: echo "here is my second job"       
 
 
