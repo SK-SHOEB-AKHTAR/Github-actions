@@ -6,7 +6,7 @@ jobs:
         steps:
             - name: "first job"
               run: echo "my second job is here"
-    mysecondjob:
+    my-secondjob:
         runs-on: ubuntu-letest
         steps:
             - name: second job
