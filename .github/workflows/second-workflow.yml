@@ -1,0 +1,17 @@
+name: second workflow
+on: push
+jobs:
+    myjob:
+        runs-on: ubuntu-latest
+        steps:
+            - name: "first job"
+              run: echo "my second job is here"
+    mysecondjob:
+        runs-on: ubuntu-letest
+        steps:
+            - name: second job
+              run: echo "here is my second job"       
+
+
+
+
